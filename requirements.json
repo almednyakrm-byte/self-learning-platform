@@ -1,0 +1,44 @@
+{
+  "project_name": "منصة التعلم الذاتي لتعليم اللغات",
+  "project_type": "school_management",
+  "color_palette": "emerald-600 and teal-500",
+  "modules": [
+    "students",
+    "teachers",
+    "courses",
+    "progress_records"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_students",
+    "list_teachers",
+    "list_courses",
+    "view_progress_records",
+    "create_course",
+    "create_progress_record"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_students",
+      "list_courses",
+      "view_progress_records"
+    ],
+    "admin": [
+      "index",
+      "list_students",
+      "list_teachers",
+      "list_courses",
+      "view_progress_records",
+      "create_course",
+      "create_progress_record"
+    ]
+  }
+}
